@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/", "dest": "/megsyra-final.html" },
+    { "src": "/home", "dest": "/megsyra-final.html" }
+  ]
+}
